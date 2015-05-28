@@ -1,5 +1,3 @@
-# Parametrized Tests
-
 Parametrized tests are implemented as mix-ins (just a couple of tests you can insert, mix-in, to other test groups). Mix-ins are organized just like normal tests: there is a MIXIN_GROUP and a couple of MIXIN_TESTs within this group.
 
 ## MIXIN_PARAMS
