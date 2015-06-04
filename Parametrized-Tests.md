@@ -48,3 +48,5 @@ MIXIN_APPLY(ImplATestGroup, DemoMixInGroup, ImplA_test)
 }
 ```
 Now all your tests from the _DemoMixInGroup_ will be executed in the _ImplATestGroup_ with a test name of _ImplA_test_.
+
+see `MixInTest.h, MixInTest.cpp` and `MixInApplyTest.cpp` in the tests directory.
